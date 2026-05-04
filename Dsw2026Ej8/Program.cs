@@ -4,10 +4,10 @@
     {
         static void Main(string[] args)
         {
-            var p3 = new Dsw2026Ej8.Problema3.Problema3();
-            var producto = new Dsw2026Ej8.Problema3.Product("Descripcion original");
-            string resultado = p3.CompararCopias(5, producto);
-            Console.WriteLine(resultado);
+            var p4 = new Dsw2026Ej8.Problema4.Problema4();
+            Console.WriteLine(p4.CalcularPromedio(8, 6, null));  // 7
+            Console.WriteLine(p4.CalcularPromedio(null, null, null));  // 0
+            Console.WriteLine(p4.CalcularPromedio(8, -1, 10));  // 9 (ignora el -1)
         }
     }
 }

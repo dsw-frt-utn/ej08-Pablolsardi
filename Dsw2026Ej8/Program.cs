@@ -4,11 +4,10 @@
     {
         static void Main(string[] args)
         {
-            var p5 = new Dsw2026Ej8.Problema5.Problema5();
-            var retail = new Dsw2026Ej8.Problema5.RetailSale(1000m);
-            var wholesale = new Dsw2026Ej8.Problema5.WholesaleSale(1000m);
-            Console.WriteLine(p5.ObtenerImporteFinal(retail));    // 1000
-            Console.WriteLine(p5.ObtenerImporteFinal(wholesale)); // 900
+            var p6 = new Dsw2026Ej8.Problema6.Problema6();
+            Console.WriteLine(p6.NormalizarCodigoProducto(" ab 123 x ")); // AB-123-X
+            Console.WriteLine(p6.NormalizarCodigoProducto(null));          // SIN-CODIGO
+            Console.WriteLine(p6.NormalizarCodigoProducto("   "));         // SIN-CODIGO
         }
     }
 }

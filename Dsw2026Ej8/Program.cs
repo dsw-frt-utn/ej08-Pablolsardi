@@ -4,8 +4,9 @@
     {
         static void Main(string[] args)
         {
-            var p2 = new Dsw2026Ej8.Problema2.Problema2();
-            string resultado = p2.CrearResumenVenta(456, "Arroz", 3, 200m);
+            var p3 = new Dsw2026Ej8.Problema3.Problema3();
+            var producto = new Dsw2026Ej8.Problema3.Product("Descripcion original");
+            string resultado = p3.CompararCopias(5, producto);
             Console.WriteLine(resultado);
         }
     }
